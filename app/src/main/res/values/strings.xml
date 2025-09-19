@@ -1,0 +1,10 @@
+<resources>
+    <!-- Tên app -->
+    <string name="app_name">Dice Roller</string>
+
+    <!-- Văn bản của nút để lăn xúc xắc -->
+    <string name="roll">Roll</string>
+
+    <!-- Mô tả cho ảnh xúc xắc (content description) -->
+    <string name="dice_content_description">Dice showing result</string>
+</resources>
